@@ -1,0 +1,382 @@
+{
+  "id": "sun-the-wilderless",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@the_wilderless Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_3ad5dd8d8594",
+    "display_name": "the_wilderless",
+    "user_id": "@the_wilderless",
+    "description": "Community Archive-derived proof-of-search sun for @the_wilderless.",
+    "document_count": 56497,
+    "word_count": 1441964,
+    "active_days": 1472,
+    "emissions": [
+      "Time",
+      "The_Wilderless",
+      "Don",
+      "Good",
+      "Way",
+      "Things"
+    ],
+    "generated_at": "2026-06-28T13:36:44.367625+00:00",
+    "color": "#f59e0b",
+    "mass": 14.182
+  },
+  "planets": [
+    {
+      "id": "planet_51ddeda3feab",
+      "name": "Time",
+      "summary": "Archive cluster around time: 44619 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "time",
+        "thing",
+        "here",
+        "lot",
+        "now"
+      ],
+      "artifacts": [
+        {
+          "id": "art_218ffcdfe6d9",
+          "title": "Time receipt from 2022-10-07",
+          "excerpt": "Everybody wants to live in a laid back Mediterranean culture, nobody wants their repairman to show up 3 days late without any tools, look at the problem, say it’s not a problem, and leave",
+          "source_document_id": "1578258844605730816",
+          "timestamp": "2022-10-07T05:40:05+00:00",
+          "url": "https://x.com/the_wilderless/status/1578258844605730816",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, thing, here, lot."
+        },
+        {
+          "id": "art_a54a038a6190",
+          "title": "Time receipt from 2024-04-05",
+          "excerpt": "https://t.co/WuVI12mSMD",
+          "source_document_id": "1776341138045092182",
+          "timestamp": "2024-04-05T20:08:24+00:00",
+          "url": "https://x.com/the_wilderless/status/1776341138045092182",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, thing, here, lot."
+        },
+        {
+          "id": "art_b6a1dbfa03ed",
+          "title": "Time receipt from 2024-08-18",
+          "excerpt": "\"small talk is an audition for authentic connection\" was a really helpful reframe",
+          "source_document_id": "1825263015249534999",
+          "timestamp": "2024-08-18T20:06:29+00:00",
+          "url": "https://x.com/the_wilderless/status/1825263015249534999",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, thing, here, lot."
+        },
+        {
+          "id": "art_93a0b9596fd7",
+          "title": "Time receipt from 2024-01-05",
+          "excerpt": "i gotta fix this, right? https://t.co/HwtH6kXoVi",
+          "source_document_id": "1743294162252751154",
+          "timestamp": "2024-01-05T15:31:31+00:00",
+          "url": "https://x.com/the_wilderless/status/1743294162252751154",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, thing, here, lot."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_6576eacb54db",
+      "proof_score": 1,
+      "mass": 41.642,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_6266166d894a",
+      "name": "The_Wilderless",
+      "summary": "Archive cluster around the_wilderless: 3497 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "the_wilderless",
+        "somatic",
+        "work",
+        "body",
+        "here"
+      ],
+      "artifacts": [
+        {
+          "id": "art_07f4091b5cd5",
+          "title": "The_Wilderless receipt from 2022-12-14",
+          "excerpt": "@the_wilderless is genuinely moved by what his soul pulls him towards. He might talk too much sometimes, but it’s borne out of earnest excitement for what he sees emerging. That feels valuable, even I’ve gotta mute him sometimes to maintain timeline hygiene during the floods https://t.co/JN5n1GWnQu",
+          "source_document_id": "1603026781887664128",
+          "timestamp": "2022-12-14T13:59:02+00:00",
+          "url": "https://x.com/the_wilderless/status/1603026781887664128",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: the_wilderless, somatic, work, body."
+        },
+        {
+          "id": "art_98d8405742e7",
+          "title": "The_Wilderless receipt from 2023-03-31",
+          "excerpt": "Volume 2 of the Future-Bending manifesto is up and live, more views on shaping the future from where we are\n\n@s0ulDirect0r’s “The Soul of the Future,”\n@Vervoort_Joost’s “Summoning an Open-Hearted Devil”\nand @the_wilderless’ “Future-Gardening (ii)” https://t.co/A0ETWtmHBS",
+          "source_document_id": "1641782355084947456",
+          "timestamp": "2023-03-31T12:39:50+00:00",
+          "url": "https://x.com/the_wilderless/status/1641782355084947456",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: the_wilderless, somatic, work, body."
+        },
+        {
+          "id": "art_38f451ad2c56",
+          "title": "The_Wilderless receipt from 2023-03-30",
+          "excerpt": "for real, search “from:the_wilderless retirement”\n\nI’ve used that several times as a synecdoche for financial security\n\nthat’s some damn good psyopping.",
+          "source_document_id": "1641433601001811972",
+          "timestamp": "2023-03-30T13:34:01+00:00",
+          "url": "https://x.com/the_wilderless/status/1641433601001811972",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: the_wilderless, somatic, work, body."
+        },
+        {
+          "id": "art_cde9a16e32e7",
+          "title": "The_Wilderless receipt from 2023-03-26",
+          "excerpt": "Let’s say that @the_wilderless is putting together an essay collection\n\nIt’ll be mostly versions of things already published on substack or ad threads, w some updates\n\nAnd a handful of new pieces that feel important\n\nWhat pieces, old or new, would you expect/hope to see in there?",
+          "source_document_id": "1640076554733604869",
+          "timestamp": "2023-03-26T19:41:36+00:00",
+          "url": "https://x.com/the_wilderless/status/1640076554733604869",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: the_wilderless, somatic, work, body."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_70136285bafc",
+      "proof_score": 1,
+      "mass": 33.389,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_99c3b45ffa8a",
+      "name": "Don",
+      "summary": "Archive cluster around don: 2423 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "don",
+        "know",
+        "think",
+        "want",
+        "things"
+      ],
+      "artifacts": [
+        {
+          "id": "art_5a5309c657eb",
+          "title": "Don receipt from 2023-12-13",
+          "excerpt": "I grew up friends w a sociopath who hadn’t learned to mask yet and it gave me a really good early detection system for empathy disorders, and it’s wild to me how most of yall a) forget that they’re like 2% of the population, and b) don’t see obvious ones around you?",
+          "source_document_id": "1734949178843726028",
+          "timestamp": "2023-12-13T14:51:32+00:00",
+          "url": "https://x.com/the_wilderless/status/1734949178843726028",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, think, want."
+        },
+        {
+          "id": "art_d3cdee3a7006",
+          "title": "Don receipt from 2024-05-30",
+          "excerpt": "Caged tigers pace obsessively in circles\n\nCaptive parrots over-groom, pulling out feathers &amp; leaving bald patches\n\nOvercrowded grasshoppers turn into locusts - bigger, meaner swarming things\n\nOvercrowded &amp; captive humans... are fine, I'm sure, don't worry about it https://t.co/kbgGnSz6eK",
+          "source_document_id": "1796223442842239338",
+          "timestamp": "2024-05-30T16:53:35+00:00",
+          "url": "https://x.com/the_wilderless/status/1796223442842239338",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, think, want."
+        },
+        {
+          "id": "art_8b9369d23999",
+          "title": "Don receipt from 2023-11-02",
+          "excerpt": "do you ever find it weird that as a culture we decided that “progress” just means advancement in technology and numbers on a spreadsheet,\n\nand that things like moral advancement, human joy, positive relationships, fulfillment, psychological development, and purpose don’t count?",
+          "source_document_id": "1720086539664003449",
+          "timestamp": "2023-11-02T14:32:43+00:00",
+          "url": "https://x.com/the_wilderless/status/1720086539664003449",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, think, want."
+        },
+        {
+          "id": "art_5ae8ef4fb8c9",
+          "title": "Don receipt from 2024-05-01",
+          "excerpt": "\"the purpose of a system is what it does\"\n\nthere's a very real insight in that phrase, but I don't think that phrase does the best job of expressing it\n\nany better candidates?",
+          "source_document_id": "1785715441836466499",
+          "timestamp": "2024-05-01T16:58:32+00:00",
+          "url": "https://x.com/the_wilderless/status/1785715441836466499",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, think, want."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_573a93435325",
+      "proof_score": 1,
+      "mass": 34.208,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_f73347f4d090",
+      "name": "Good",
+      "summary": "Archive cluster around good: 2262 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "good",
+        "really",
+        "stuff",
+        "things",
+        "way"
+      ],
+      "artifacts": [
+        {
+          "id": "art_af952f4dd6f4",
+          "title": "Good receipt from 2023-12-09",
+          "excerpt": "@_ali_taylor read a book, play with my cats, make tea and sit on the balcony, put on calm music and do some stretching, do a bit of journaling by hand, breathwork, call someone and voice chat, draw/doodle... a lot of good wind-down options",
+          "source_document_id": "1733384507330375879",
+          "timestamp": "2023-12-09T07:14:05+00:00",
+          "url": "https://x.com/the_wilderless/status/1733384507330375879",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, really, stuff, things."
+        },
+        {
+          "id": "art_3f6cd7f18c73",
+          "title": "Good receipt from 2023-10-24",
+          "excerpt": "So weird that the eightfold path is basically “start living virtuously and directing your intention towards what’s good”\n\nand meditation culture has somehow so often turned it into “optimize your psychotech stack to better thrive under Moloch’s reign”",
+          "source_document_id": "1716793984654233992",
+          "timestamp": "2023-10-24T12:29:17+00:00",
+          "url": "https://x.com/the_wilderless/status/1716793984654233992",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, really, stuff, things."
+        },
+        {
+          "id": "art_35515b1cfb6e",
+          "title": "Good receipt from 2023-09-20",
+          "excerpt": "IN THIS HOUSE WE BELIEVE:\n\nMY EXPERIENCE IS A REASONABLE REFERENCE\n\nI MAKE CORRECT ASSESSMENTS OF THE WORLD\n\nI AM GOOD\n\nMY GROUP IS A REASONABLE REFERENCE\n\nMY GROUP IS GOOD\n\nPEOPLES ATTRIBUTES SHAPE OUTCOMES https://t.co/dfdgXfN4GF",
+          "source_document_id": "1704493214751653962",
+          "timestamp": "2023-09-20T13:50:25+00:00",
+          "url": "https://x.com/the_wilderless/status/1704493214751653962",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, really, stuff, things."
+        },
+        {
+          "id": "art_05917687a7f3",
+          "title": "Good receipt from 2024-07-05",
+          "excerpt": "Just checking, but yall DO realize we're all wrong about everything, right?\n\nLike, that our lil pet ideas &amp; systems &amp; lineages about the cosmos are good-enough compressions of the view from inside a human life, but that they're definitely nowhere near whatever's really going on?",
+          "source_document_id": "1809088042134634945",
+          "timestamp": "2024-07-05T04:52:55+00:00",
+          "url": "https://x.com/the_wilderless/status/1809088042134634945",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, really, stuff, things."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_b1926d718f20",
+      "proof_score": 1,
+      "mass": 33.674,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_9ab6e0c7c67d",
+      "name": "Way",
+      "summary": "Archive cluster around way: 2029 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "way",
+        "things",
+        "lot",
+        "thing",
+        "work"
+      ],
+      "artifacts": [
+        {
+          "id": "art_7ab4cb89162b",
+          "title": "Way receipt from 2024-05-20",
+          "excerpt": "Jung: what is the right way for me can be a disaster for you. You must encounter your own soul and find your own way. Woe betide those who live by imitation.\n\nJungians: lol he was probably joking https://t.co/HXbnRcRzXc",
+          "source_document_id": "1792590049533427824",
+          "timestamp": "2024-05-20T16:15:47+00:00",
+          "url": "https://x.com/the_wilderless/status/1792590049533427824",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: way, things, lot, thing."
+        },
+        {
+          "id": "art_8964d6d7f453",
+          "title": "Way receipt from 2023-06-22",
+          "excerpt": "If you have no idea what “lemur” means on Twitter or what a “vibe camp” is, let me know—I need to follow all of you so you can show me the way out",
+          "source_document_id": "1671934846023745559",
+          "timestamp": "2023-06-22T17:35:04+00:00",
+          "url": "https://x.com/the_wilderless/status/1671934846023745559",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: way, things, lot, thing."
+        },
+        {
+          "id": "art_2bade698012f",
+          "title": "Way receipt from 2023-11-28",
+          "excerpt": "Y’know in fantasy where they build up the world and you just accept that the world works that way,\n\nThen they reveal Something Happened in a previous age which Unbalanced The World, &amp; now everyone just finds the consequences of that imbalance normal?\n\nI think about that a lot",
+          "source_document_id": "1729571433578180613",
+          "timestamp": "2023-11-28T18:42:18+00:00",
+          "url": "https://x.com/the_wilderless/status/1729571433578180613",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: way, things, lot, thing."
+        },
+        {
+          "id": "art_abe8b4ad8fa1",
+          "title": "Way receipt from 2023-01-14",
+          "excerpt": "I used to convince myself that by constantly dragging every positive conversation back to darkness, pessimism, &amp; horror, I was doing some sacred duty to keep things grounded(???)\n\nNow, it’s p clear that I just felt like shit &amp; wanted to affirm I was Correct to feel that way",
+          "source_document_id": "1614263133064806401",
+          "timestamp": "2023-01-14T14:08:17+00:00",
+          "url": "https://x.com/the_wilderless/status/1614263133064806401",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: way, things, lot, thing."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_aeb334bc3cc7",
+      "proof_score": 1,
+      "mass": 33.831,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_8253c9f24df1",
+      "name": "Things",
+      "summary": "Archive cluster around things: 1667 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "things",
+        "other",
+        "those",
+        "lot",
+        "work"
+      ],
+      "artifacts": [
+        {
+          "id": "art_cb864aa827a2",
+          "title": "Things receipt from 2024-04-12",
+          "excerpt": "\"Cilantro tastes like soap if you have this specific gene\"\n\nA common misconception: it's not simply that you have the gene, the gene is activated  by a combination of genetic &amp; lifestyle factors\n\nHere are the most common things that turn on the cilantro-soap gene:\n🧵 https://t.co/B7dSsVSDwl",
+          "source_document_id": "1778776343678783539",
+          "timestamp": "2024-04-12T13:25:03+00:00",
+          "url": "https://x.com/the_wilderless/status/1778776343678783539",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: things, other, those, lot."
+        },
+        {
+          "id": "art_cb2628597d07",
+          "title": "Things receipt from 2024-06-15",
+          "excerpt": "one of the main things I learned dating her was that rock stars are generally not that interesting, as people",
+          "source_document_id": "1801848228335227184",
+          "timestamp": "2024-06-15T05:24:29+00:00",
+          "url": "https://x.com/the_wilderless/status/1801848228335227184",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: things, other, those, lot."
+        },
+        {
+          "id": "art_47ce16fcbe3f",
+          "title": "Things receipt from 2023-09-15",
+          "excerpt": "in high school I knew these kids who kept doing things ironically for a gag, and then it slowly morphed into becoming who they are\n\nstarted out mild, with playing annoying music while gaming to be funny,",
+          "source_document_id": "1702594237550698792",
+          "timestamp": "2023-09-15T08:04:33+00:00",
+          "url": "https://x.com/the_wilderless/status/1702594237550698792",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: things, other, those, lot."
+        },
+        {
+          "id": "art_87ba99706dfb",
+          "title": "Things receipt from 2024-02-09",
+          "excerpt": "no one ever told me the 5 stages of grief are straightforwardly functional\n\ndenial: yeah, sometimes \"problems\" are kinda fake and will go away\n\nanger: sometimes raising the energy to fight back solves it\n\nbargaining: sometimes you CAN make sacrifices, change things, and it's all…",
+          "source_document_id": "1755975300461023528",
+          "timestamp": "2024-02-09T15:21:50+00:00",
+          "url": "https://x.com/the_wilderless/status/1755975300461023528",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: things, other, those, lot."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_7f0e2c27d21d",
+      "proof_score": 1,
+      "mass": 33.149,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
